@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Deep Forest Green Background with smooth premium curvature -->
+  <rect width="512" height="512" rx="112" fill="#0E2E20"/>
+  
+  <!-- Subtle Elegant Inner Gold Framed Border -->
+  <rect x="32" y="32" width="448" height="448" rx="84" fill="none" stroke="#D4AF37" stroke-width="16" stroke-opacity="0.75"/>
+  
+  <!-- Intertwined Elite Serif Monogram (EH) -->
+  <text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" font-family="'Cormorant Garamond', 'Times New Roman', serif" font-size="270" font-weight="700" fill="#F3D060" letter-spacing="-12">EH</text>
+</svg>
