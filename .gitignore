@@ -1,0 +1,27 @@
+# Custom project references and raw assets
+references/
+references
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files & logs
+*.log
+*.tmp
+*.bak
+*.swp
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.local

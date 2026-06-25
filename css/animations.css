@@ -1,0 +1,55 @@
+/* ==================== ELATAM HOME: ADVANCED MICRO-ANIMATIONS ==================== */
+
+/* Smooth fade and scale transitions for product filtering */
+.fade-out {
+  opacity: 0;
+  transform: scale(0.95);
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+.fade-in {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Arrow Hover Micro-Interactions */
+.arrow-icon {
+  display: inline-block;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+button:hover .arrow-icon,
+a:hover .arrow-icon {
+  transform: translateX(6px);
+}
+
+/* Shimmer Effect for Gold Buttons */
+@keyframes goldShimmer {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.shimmer-active {
+  background-size: 200% 200%;
+  animation: goldShimmer 3s ease infinite;
+}
+
+/* Backdrop Blur Entrances */
+@keyframes backdropFadeIn {
+  from { opacity: 0; backdrop-filter: blur(0px); }
+  to { opacity: 1; backdrop-filter: blur(12px); }
+}
+
+/* Floating Bag Counter Bounce */
+@keyframes bagBounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.35); }
+}
+
+.counter-bounce {
+  animation: bagBounce 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
